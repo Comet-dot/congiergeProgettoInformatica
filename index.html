@@ -1,0 +1,483 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sebastian — L'assistente che capisce il contesto.</title>
+  <meta name="description" content="Non cercare. Descrivi la situazione. Al resto pensiamo noi. Sebastian è l'assistente intelligente che capisce il contesto, non solo i filtri.">
+  <link rel="stylesheet" href="style.css">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>◆</text></svg>">
+</head>
+<body>
+
+  <!-- ─── NAV ─── -->
+  <nav id="nav">
+    <div class="container">
+      <a href="#" class="nav-logo">Sebastian</a>
+      <ul class="nav-links">
+        <li><a href="#come-funziona">Come funziona</a></li>
+        <li><a href="#parametri">Parametri</a></li>
+        <li><a href="#momento">Prova</a></li>
+        <li><a href="#team">Team</a></li>
+        <li><a href="#contatti" class="nav-cta">Richiedi Demo</a></li>
+      </ul>
+      <button class="nav-hamburger" id="hamburger" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- ─── HERO ─── -->
+  <section class="hero" id="hero">
+    <div class="container">
+      <div class="hero-content">
+        <h1 class="reveal">Non cercare.<br>Descrivi la situazione.<br><em>Al resto pensiamo noi.</em></h1>
+        <p class="hero-subtitle reveal reveal-delay-1">L'assistente che capisce il contesto, non solo i filtri.</p>
+
+        <div class="chat-demo reveal reveal-delay-2" id="chat-demo">
+          <div class="chat-header">
+            <div class="chat-dot"></div>
+            <span>Sebastian</span>
+          </div>
+          <div class="chat-body">
+            <div class="chat-user-msg">Sono a Milano per lavoro, cena con cliente importante, budget medio-alto, hotel in centro.</div>
+            <div class="chat-response visible">
+              <div class="response-label">Proposta Sebastian</div>
+              <div class="response-card">
+                <h4>Ristorante — Seta by Antonio Guida</h4>
+                <p>Due stelle Michelin, Mandarin Oriental. Servizio impeccabile, ambiente sobrio. Cucina che lascia il segno senza distrarre dalla conversazione.</p>
+                <span class="tag">Business dinner</span><span class="tag">Michelin</span><span class="tag">Centro</span>
+              </div>
+              <div class="response-card">
+                <h4>Orario consigliato — 20:30</h4>
+                <p>Più tranquillo dopo le 20:15. Tavoli distanziati, acustica gestibile. Conversazione fluida garantita.</p>
+                <span class="tag">Timing ottimale</span>
+              </div>
+              <div class="response-card">
+                <h4>Transfer — NCC privato</h4>
+                <p>Auto con conducente dal vostro hotel. Arrivo 5 minuti prima, nessuno stress. Rientro incluso.</p>
+                <span class="tag">Trasporto</span><span class="tag">Nessun pensiero</span>
+              </div>
+              <div class="response-summary">
+                <p>NCC alle 20:10 → Cena ore 20:30 al Seta → Dopocena al bar dell'hotel. Durata stimata: 2h30. Prenotazione confermata per 2.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-ctas reveal reveal-delay-3">
+          <a href="#contatti" class="btn-primary">Richiedi demo</a>
+          <a href="#business" class="btn-secondary">Diventa partner</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ─── IL PROBLEMA ─── -->
+  <section class="problem" id="problema">
+    <div class="container">
+      <div class="section-label reveal">Il problema</div>
+      <div class="problem-grid">
+        <div class="problem-card reveal">
+          <div class="source">TripAdvisor</div>
+          <h3>Ti dà 3.000 risultati.</h3>
+        </div>
+        <div class="problem-card reveal reveal-delay-1">
+          <div class="source">Google Maps</div>
+          <h3>Ti dà una mappa.</h3>
+        </div>
+        <div class="problem-card highlight reveal reveal-delay-2">
+          <div class="source">Sebastian</div>
+          <h3>Ti dà una decisione.</h3>
+        </div>
+      </div>
+      <div class="problem-footer reveal">
+        <p>Non scegli tra opzioni.<br><em>Ottieni una soluzione pensata per il tuo momento.</em></p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ─── COME FUNZIONA ─── -->
+  <section id="come-funziona">
+    <div class="container">
+      <div class="section-label reveal">Come funziona</div>
+      <h2 class="section-title reveal">Tre passaggi. Zero rumore.</h2>
+      <p class="section-subtitle reveal">Dal contesto alla soluzione, senza ricerche inutili.</p>
+
+      <div class="how-it-works-grid">
+        <div class="step-card reveal">
+          <div class="step-number">01</div>
+          <h3>Contesto</h3>
+          <p>Occasione, compagnia, tempo, budget, vibe, meteo. Tutto quello che serve per capire il tuo momento.</p>
+        </div>
+        <div class="step-card reveal reveal-delay-1">
+          <div class="step-number">02</div>
+          <h3>Interpretazione</h3>
+          <p>AI che legge recensioni, analizza tono e atmosfera reale. Non stelline — comprensione.</p>
+        </div>
+        <div class="step-card reveal reveal-delay-2">
+          <div class="step-number">03</div>
+          <h3>Orchestrazione</h3>
+          <p>Esperienza completa: ristorante + hotel + trasporti + attività. Tutto coerente, tutto coordinato.</p>
+        </div>
+      </div>
+
+      <div class="how-simulation reveal">
+        <div class="how-sim-header">
+          <div class="scenario">"Weekend a Milano per coppia internazionale, vibe elegante ma non formale."</div>
+          <div class="badge">Simulazione</div>
+        </div>
+        <div class="how-sim-body">
+          <div class="sim-item">
+            <div class="sim-label">Venerdì sera</div>
+            <h4>Cena — Langosteria Bistrot</h4>
+            <p>Elegante senza dress code rigido. Pesce contemporaneo, atmosfera sofisticata ma rilassata. Ideale per coppia.</p>
+          </div>
+          <div class="sim-item">
+            <div class="sim-label">Hotel</div>
+            <h4>Palazzo Parigi</h4>
+            <p>Suite con terrazza. Zona Brera, a piedi da tutto. Check-in privato alle 15:00.</p>
+          </div>
+          <div class="sim-item">
+            <div class="sim-label">Sabato</div>
+            <h4>Fondazione Prada + Aperitivo</h4>
+            <p>Mattina alla fondazione, pranzo nel quartiere. Aperitivo serale al Ceresio 7 con vista.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ─── COSA CI RENDE DIVERSI ─── -->
+  <section class="comparison" id="differenza">
+    <div class="container">
+      <div class="section-label reveal">Cosa ci rende diversi</div>
+      <h2 class="section-title reveal">Non un'altra app di ricerca.</h2>
+      <p class="section-subtitle reveal">La differenza tra cercare e ottenere.</p>
+
+      <div class="comparison-table reveal">
+        <div class="comparison-row header">
+          <div class="comparison-cell">Gli altri</div>
+          <div class="comparison-cell">Sebastian</div>
+        </div>
+        <div class="comparison-row">
+          <div class="comparison-cell">Filtri statici</div>
+          <div class="comparison-cell">Contesto dinamico</div>
+        </div>
+        <div class="comparison-row">
+          <div class="comparison-cell">4.3 stelle</div>
+          <div class="comparison-cell">Atmosfera spiegata</div>
+        </div>
+        <div class="comparison-row">
+          <div class="comparison-cell">Servizi separati</div>
+          <div class="comparison-cell">Esperienza integrata</div>
+        </div>
+        <div class="comparison-row">
+          <div class="comparison-cell">Ricerca</div>
+          <div class="comparison-cell">Decisione guidata</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ─── PARAMETRI INTELLIGENTI ─── -->
+  <section id="parametri">
+    <div class="container">
+      <div class="section-label reveal">Parametri intelligenti</div>
+      <h2 class="section-title reveal">Non filtri. Comprensione.</h2>
+      <p class="section-subtitle reveal">Ogni dettaglio conta. Noi lo leggiamo.</p>
+
+      <div class="params-grid">
+        <div class="param-card reveal">
+          <div class="param-icon">◎</div>
+          <h3>Stile di vita / Vibe</h3>
+          <p>Non "elegante" o "casual". Capiamo se vuoi un posto dove stare comodo in sneakers o dove serve la giacca.</p>
+        </div>
+        <div class="param-card reveal reveal-delay-1">
+          <div class="param-icon">◉</div>
+          <h3>Nazionalità e lingua</h3>
+          <p>Un investitore giapponese e un cliente texano non vogliono la stessa cena. Lo sappiamo.</p>
+        </div>
+        <div class="param-card reveal reveal-delay-2">
+          <div class="param-icon">◈</div>
+          <h3>Accessibilità reale</h3>
+          <p>Non "accessibile" con un'icona. Verifichiamo rampe, ascensori, spazi reali. Sul serio.</p>
+        </div>
+        <div class="param-card reveal">
+          <div class="param-icon">◇</div>
+          <h3>Diete e allergie</h3>
+          <p>Non solo vegano. Senza lattosio, senza contaminazione, con opzioni sicure. Verificate, non ipotizzate.</p>
+        </div>
+        <div class="param-card reveal reveal-delay-1">
+          <div class="param-icon">◆</div>
+          <h3>Storico comportamentale</h3>
+          <p>Impariamo. Se hai già scelto tre volte ristoranti giapponesi minimal, non ti proporremo una trattoria rustica.</p>
+        </div>
+        <div class="param-card reveal reveal-delay-2">
+          <div class="param-icon">◊</div>
+          <h3>Tipo di compagnia</h3>
+          <p>Cena con il capo, uscita con amici, primo appuntamento. Tre mondi diversi, tre proposte diverse.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ─── DESCRIVI IL MOMENTO ─── -->
+  <section class="moment" id="momento">
+    <div class="container">
+      <div class="section-label reveal">Provalo</div>
+      <h2 class="section-title reveal" style="color: #fff;">Descrivi il momento.</h2>
+      <p class="section-subtitle reveal" style="color: rgba(255,255,255,0.55);">Clicca uno scenario. Guarda cosa succede.</p>
+
+      <div class="moment-list">
+
+        <div class="moment-card reveal" data-scenario="investitore">
+          <div class="moment-card-header">
+            <h3>"Prima cena con investitore."</h3>
+            <span class="moment-toggle">+</span>
+          </div>
+          <div class="moment-card-body">
+            <div class="moment-result-cards">
+              <div class="moment-res-card">
+                <div class="mlabel">Ristorante</div>
+                <h4>D'O — Davide Oldani</h4>
+                <p>Stella Michelin, cucina "pop" d'autore. Elegante ma non ostentato. Perfetto per impressionare senza sembrare che stai cercando di impressionare.</p>
+              </div>
+              <div class="moment-res-card">
+                <div class="mlabel">Location</div>
+                <h4>Sala riservata disponibile</h4>
+                <p>Tavolo in area semi-privata. Nessuna distrazione, conversazione protetta. Prenotazione alle 20:30 per massima tranquillità.</p>
+              </div>
+              <div class="moment-res-card">
+                <div class="mlabel">Dettaglio</div>
+                <h4>Wine pairing su misura</h4>
+                <p>Selezione di vini comunicata in anticipo al sommelier. Nessuna interruzione per scelte al tavolo. Tutto fluido.</p>
+              </div>
+            </div>
+            <div class="moment-result-note">
+              <p>Dress code: smart casual. NCC disponibile. Durata stimata 2h. Il ristorante è abituato a cene di lavoro — il servizio sa quando parlare e quando sparire.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="moment-card reveal reveal-delay-1" data-scenario="romantico">
+          <div class="moment-card-header">
+            <h3>"Weekend romantico, zero trappole turistiche."</h3>
+            <span class="moment-toggle">+</span>
+          </div>
+          <div class="moment-card-body">
+            <div class="moment-result-cards">
+              <div class="moment-res-card">
+                <div class="mlabel">Venerdì sera</div>
+                <h4>Cena al Ratanà</h4>
+                <p>Cucina milanese contemporanea in un ex casello ferroviario. Atmosfera intima, luci calde, piatti che raccontano il territorio senza retorica.</p>
+              </div>
+              <div class="moment-res-card">
+                <div class="mlabel">Sabato</div>
+                <h4>Brera + Orto Botanico + Aperitivo</h4>
+                <p>Mattina tra le gallerie di Brera (niente Duomo). Pausa all'Orto Botanico. Aperitivo al Botanical Club, cocktail con ingredienti botanici.</p>
+              </div>
+              <div class="moment-res-card">
+                <div class="mlabel">Hotel</div>
+                <h4>Maison Milano — UNA Esperienze</h4>
+                <p>Boutique hotel in zona Brera. Design elegante, colazione servita in camera. Niente catena, niente lobby caotica.</p>
+              </div>
+            </div>
+            <div class="moment-result-note">
+              <p>Tutto a distanza pedonale. Nessun taxi necessario. Itinerario progettato per vivere la città, non per "visitarla".</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="moment-card reveal reveal-delay-2" data-scenario="glutenfree">
+          <div class="moment-card-header">
+            <h3>"Cena gluten free per cliente internazionale."</h3>
+            <span class="moment-toggle">+</span>
+          </div>
+          <div class="moment-card-body">
+            <div class="moment-result-cards">
+              <div class="moment-res-card">
+                <div class="mlabel">Ristorante</div>
+                <h4>Joia — Pietro Leemann</h4>
+                <p>Alta cucina vegetariana con protocollo gluten free certificato. Cucina separata per contaminazione. Menu degustazione adattabile.</p>
+              </div>
+              <div class="moment-res-card">
+                <div class="mlabel">Comunicazione</div>
+                <h4>Briefing allo chef in anticipo</h4>
+                <p>Allergie comunicate 48h prima. Menu stampato con indicazione ingredienti in inglese. Zero sorprese al tavolo.</p>
+              </div>
+              <div class="moment-res-card">
+                <div class="mlabel">Alternativa</div>
+                <h4>Bioesserì — Porta Nuova</h4>
+                <p>Opzione più casual. Certificato AIC (Associazione Italiana Celiachia). Cucina interamente gluten free, nessun rischio di cross-contamination.</p>
+              </div>
+            </div>
+            <div class="moment-result-note">
+              <p>Non "abbiamo opzioni senza glutine". Ogni piatto è verificato. Menu condiviso in anticipo via email nella lingua del cliente.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="moment-card reveal reveal-delay-3" data-scenario="volo">
+          <div class="moment-card-header">
+            <h3>"Tre ore libere prima del volo."</h3>
+            <span class="moment-toggle">+</span>
+          </div>
+          <div class="moment-card-body">
+            <div class="moment-result-cards">
+              <div class="moment-res-card">
+                <div class="mlabel">Opzione 1</div>
+                <h4>Fondazione Prada — 1h30</h4>
+                <p>A 15 minuti da Linate. Architettura di Rem Koolhaas, mostra temporanea inclusa. Bar Luce per un caffè firmato Wes Anderson.</p>
+              </div>
+              <div class="moment-res-card">
+                <div class="mlabel">Opzione 2</div>
+                <h4>Pranzo veloce — Pavé</h4>
+                <p>Bakery artigianale in zona Porta Venezia. Pranzo in 30 minuti, qualità altissima. Perfetto se preferisci mangiare bene senza sederti un'ora.</p>
+              </div>
+              <div class="moment-res-card">
+                <div class="mlabel">Logistics</div>
+                <h4>NCC → Linate alle 14:30</h4>
+                <p>Auto prenotata con buffer di 20 minuti. Nessuno stress. Se il volo è da Malpensa, il piano cambia completamente — ce ne occupiamo noi.</p>
+              </div>
+            </div>
+            <div class="moment-result-note">
+              <p>Calcolato su volo Linate ore 16:00. Tempo reale considerato: spostamenti, code sicurezza, margine. Non "cose da fare" — un piano che funziona.</p>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ─── USE CASE VERTICALI ─── -->
+  <section id="usecases">
+    <div class="container">
+      <div class="section-label reveal">Use case</div>
+      <h2 class="section-title reveal">Per chi è pensato.</h2>
+      <p class="section-subtitle reveal">Un focus chiaro. Espansione progressiva.</p>
+
+      <div class="usecases-grid">
+        <div class="usecase-card featured reveal">
+          <div class="usecase-badge">Focus attuale</div>
+          <h3>Business Traveler</h3>
+          <p>Cene importanti, tempi stretti, zero errori. Per chi viaggia per lavoro e non ha tempo di cercare — solo di decidere.</p>
+        </div>
+        <div class="usecase-card reveal reveal-delay-1">
+          <div class="usecase-badge">In arrivo</div>
+          <h3>Hotel & Aeroporti</h3>
+          <p>Sebastian white-label integrato nella struttura. SaaS per chi vuole offrire un servizio premium ai propri ospiti.</p>
+        </div>
+        <div class="usecase-card reveal reveal-delay-2">
+          <div class="usecase-badge">In arrivo</div>
+          <h3>Turista Premium</h3>
+          <p>Esperienze curate, niente caos. Per chi vuole vivere una città, non sopravviverci.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ─── MOAT & TECNOLOGIA ─── -->
+  <section class="moat" id="tecnologia">
+    <div class="container">
+      <div class="section-label reveal">Tecnologia</div>
+      <h2 class="section-title reveal">Perché non è copiabile in 6 mesi.</h2>
+      <p class="section-subtitle reveal">Niente buzzword. Ecco cosa facciamo davvero.</p>
+
+      <div class="moat-grid">
+        <div class="moat-card reveal">
+          <h3>Interpretazione semantica delle recensioni</h3>
+          <p>Non contiamo le stelle. Leggiamo il significato. Il nostro modello analizza tono, contesto e dettagli che un rating numerico non coglie.</p>
+        </div>
+        <div class="moat-card reveal reveal-delay-1">
+          <h3>Apprendimento comportamentale</h3>
+          <p>Il sistema impara dalle scelte. Non i tuoi dati personali — il tuo pattern decisionale. Ogni interazione rende il servizio più preciso.</p>
+        </div>
+        <div class="moat-card reveal">
+          <h3>Curation qualitativa proprietaria</h3>
+          <p>Layer umano sopra l'AI. Ogni luogo viene verificato e contestualizzato da persone che lo conoscono, non solo da algoritmi.</p>
+        </div>
+        <div class="moat-card reveal reveal-delay-1">
+          <h3>Partnership locali selettive</h3>
+          <p>Relazioni dirette con ristoratori, hotel, operatori. Non scraping — collaborazione. Questo crea una rete che non si replica.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ─── BUSINESS MODEL ─── -->
+  <section id="business">
+    <div class="container">
+      <div class="section-label reveal">Business model</div>
+      <h2 class="section-title reveal">Come funziona il modello.</h2>
+      <p class="section-subtitle reveal">Due percorsi. Entrambi chiari.</p>
+
+      <div class="bmodel-grid">
+        <div class="bmodel-card reveal">
+          <div class="bmodel-for">Per strutture e aziende</div>
+          <h3>White-label SaaS</h3>
+          <p>Il nostro assistente, integrato nella tua piattaforma. Per hotel, aeroporti, travel agency che vogliono offrire un servizio premium senza costruirlo da zero. Subscription model con setup personalizzato.</p>
+        </div>
+        <div class="bmodel-card reveal reveal-delay-1">
+          <div class="bmodel-for">Per utenti finali</div>
+          <h3>Commissioni su prenotazioni</h3>
+          <p>Quando orchestriamo un'esperienza completa — ristorante, hotel, trasporto — guadagniamo una commissione sulle prenotazioni generate. L'utente non paga di più. Il valore è nella qualità della selezione.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ─── TEAM ─── -->
+  <section class="team" id="team">
+    <div class="container">
+      <div class="section-label reveal">Il team</div>
+      <h2 class="section-title reveal" style="color: #fff;">Le persone dietro al progetto.</h2>
+
+      <div class="team-grid">
+        <div class="team-card reveal">
+          <div class="team-avatar">D</div>
+          <h3>Daniil</h3>
+          <div class="team-role">Tech / AI</div>
+          <p>Architettura del modello e infrastruttura. Trasforma il contesto in decisioni intelligenti.</p>
+        </div>
+        <div class="team-card reveal reveal-delay-1">
+          <div class="team-avatar">A</div>
+          <h3>Angela</h3>
+          <div class="team-role">Experience / Travel</div>
+          <p>Conosce il settore dall'interno. Garantisce che ogni proposta sia reale, non generata a caso.</p>
+        </div>
+        <div class="team-card reveal reveal-delay-2">
+          <div class="team-avatar">T</div>
+          <h3>Tia</h3>
+          <div class="team-role">Data / Operations</div>
+          <p>Struttura i dati, gestisce le pipeline. Fa funzionare tutto quello che non si vede.</p>
+        </div>
+        <div class="team-card reveal reveal-delay-3">
+          <div class="team-avatar">M</div>
+          <h3>Mirko</h3>
+          <div class="team-role">Strategy / Vision</div>
+          <p>Direzione del prodotto e posizionamento. Decide dove andiamo e perché.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ─── FOOTER ─── -->
+  <footer id="contatti">
+    <div class="container">
+      <div class="footer-content">
+        <div class="footer-logo">Sebastian</div>
+        <ul class="footer-links">
+          <li><a href="mailto:info@sebastian.ai">info@sebastian.ai</a></li>
+          <li><a href="#come-funziona">Come funziona</a></li>
+          <li><a href="#team">Team</a></li>
+        </ul>
+        <div class="footer-copy">© 2026 Sebastian. Tutti i diritti riservati.</div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
